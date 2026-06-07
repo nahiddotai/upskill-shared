@@ -1,0 +1,23 @@
+{
+  "skill_name": "nahids-notebook-idea-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I ran the weekly newsletter scan. Sources include screenshots named cc limits.png, email sum.mp4, anthropic next webinar.png, and Notion pages Alesia plus Claude operator ideas. Completed episodes include Claude Design, CLAUDE.md, Deep Research, Perplexity Search, FigJam AI, and AI meeting notes. Give me 5 newsletter ideas that are practical and not theoretical.",
+      "expected_output": "Five ideas with named source references, closest Done episode comparison, an exact gap, and an immediate workflow readers can try.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Pressure-test these ideas against Nahid's Notebook archive: 'Use AI before planning', 'Make AI test your offer', 'AI workflow for long emails', 'How I use screenshots for ideas'. Tell me which are too vague and rewrite the strongest 3.",
+      "expected_output": "A critique that rejects or rewrites abstract ideas into specific named-input workflows with same-day application.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "The automation already gathered screenshots and Notion pages. Now find the newsletter gap by sampling random Done episodes, not only recent ones, and produce 3 approval-ready ideas in Nahid's style.",
+      "expected_output": "Three approval-ready ideas that explicitly mention random Done episode comparison and include try-today workflows.",
+      "files": []
+    }
+  ]
+}

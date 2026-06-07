@@ -1,0 +1,19 @@
+{
+  "name": "upskill-shared",
+  "owner": {
+    "name": "nahiddotai",
+    "url": "https://github.com/nahiddotai"
+  },
+  "metadata": {
+    "description": "Skills nahiddotai shares publicly via Upskill.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "nahids-notebook-idea-generator",
+      "source": "./plugins/nahids-notebook-idea-generator",
+      "version": "0.1.0",
+      "description": "Use this skill whenever generating, refining, or pressure-testing newsletter topic ideas for Nahid's Notebook after recent screenshots, local files, Notion pages, Threads, workflow notes, or completed newsletter episodes have been gathered. This skill is especially important for weekly newsletter idea automations, \"is this too similar?\", \"find the gap\", \"give me 3-6 ideas\", and requests where ideas must be practical, non-obvious, grounded in Nahid's usage, immediately usable by non-technical operators, and compared against random Done newsletter episodes rather than only the most recent posts."
+    }
+  ]
+}
